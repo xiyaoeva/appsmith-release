@@ -265,7 +265,7 @@
     "@faker-js/faker": "^7.4.0",
     "@grafana/faro-webpack-plugin": "^0.2.1",
     "@octokit/rest": "^20.0.1",
-    "@peculiar/webcrypto": "^1.4.3",
+    "@peculiar/webcrypto": "^2.0.0",
     "@playwright/test": "1.59.1",
     "@pmmmwh/react-refresh-webpack-plugin": "^0.5.3",
     "@simonsmith/cypress-image-snapshot": "^9.1.0",
